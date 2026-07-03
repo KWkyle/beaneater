@@ -39,7 +39,7 @@ class Beaneater
     def transmit(command, options={})
       options[:job_parser] = @job_parser
       options[:tube] = self
-      client.connection.transmit(command, options)
+      client.connection.transmit(command, **options)
     end
 
     # Inserts job with specified body onto tube.
